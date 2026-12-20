@@ -3,14 +3,14 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Services & Pricing | ProDent Advisors</title>
-  <meta name="description" content="Clear scopes and transparent starting prices for dental practice startups, advisory, patient growth, billing, and credentialing." />
+  <title>Dental Consulting Services &amp; Pricing | ProDent Advisors</title>
+  <meta name="description" content="Transparent pricing for dental practice startups, consulting, marketing, insurance billing and credentialing. Clear scopes, month-to-month, nationwide." />
   <link rel="canonical" href="https://prodentadvisors.com/services.html" />
   <meta name="theme-color" content="#06232e" />
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="ProDent Advisors" />
-  <meta property="og:title" content="Services & Pricing | ProDent Advisors" />
-  <meta property="og:description" content="Startups, consulting, marketing, billing, and credentialing for dental practices — every price listed up front." />
+  <meta property="og:title" content="Dental Consulting Services &amp; Pricing | ProDent Advisors" />
+  <meta property="og:description" content="Transparent pricing for dental practice startups, consulting, marketing, insurance billing and credentialing. Clear scopes, month-to-month, nationwide." />
   <meta property="og:url" content="https://prodentadvisors.com/services.html" />
   <meta property="og:image" content="https://prodentadvisors.com/assets/img/og-image.png" />
   <meta name="twitter:card" content="summary_large_image" />
@@ -22,19 +22,308 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link rel="stylesheet" href="assets/css/styles.css" />
   <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "OfferCatalog",
-    "name": "ProDent Advisors Services",
-    "itemListElement": [
-      { "@type": "Offer", "name": "Dental Practice Startup (Turnkey)", "price": "35000", "priceCurrency": "USD" },
-      { "@type": "Offer", "name": "Dental Practice Startup (DIY Guidance)", "price": "15000", "priceCurrency": "USD" },
-      { "@type": "Offer", "name": "Hourly Consulting", "price": "1000", "priceCurrency": "USD" },
-      { "@type": "Offer", "name": "Ongoing Retainer", "price": "6000", "priceCurrency": "USD" },
-      { "@type": "Offer", "name": "SEO", "price": "899", "priceCurrency": "USD" },
-      { "@type": "Offer", "name": "Insurance Credentialing (per company)", "price": "150", "priceCurrency": "USD" }
-    ]
-  }
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": [
+        "ProfessionalService",
+        "Organization"
+      ],
+      "@id": "https://prodentadvisors.com/#organization",
+      "name": "ProDent Advisors",
+      "legalName": "ProDent Advisors, LLC",
+      "url": "https://prodentadvisors.com/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://prodentadvisors.com/assets/img/logo-full.png"
+      },
+      "image": "https://prodentadvisors.com/assets/img/og-image.png",
+      "description": "Dental practice consulting firm helping dentists across the United States open new practices (turnkey and DIY-guided startups), run them (hourly and retainer consulting, A/R audits, compliance), grow them (Google Ads, SEO, Meta ads, websites, branding) and get paid (dental insurance billing, eligibility verification, insurance and Medicaid credentialing).",
+      "foundingDate": "2024-02",
+      "founder": {
+        "@id": "https://prodentadvisors.com/about.html#kathim-mualla"
+      },
+      "telephone": "+1-571-464-2655",
+      "email": "info@prodentadvisors.com",
+      "priceRange": "$$$",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Sterling",
+        "addressRegion": "VA",
+        "addressCountry": "US"
+      },
+      "areaServed": {
+        "@type": "Country",
+        "name": "United States"
+      },
+      "knowsAbout": [
+        "Dental practice consulting",
+        "New dental practice startups",
+        "Dental practice management",
+        "Dental marketing",
+        "Google Ads for dentists",
+        "Dental SEO",
+        "Dental insurance billing",
+        "Dental revenue cycle management",
+        "Dental insurance credentialing",
+        "Medicaid dental credentialing",
+        "Dentrix",
+        "Denticon",
+        "CallRail"
+      ],
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "telephone": "+1-571-464-2655",
+        "email": "info@prodentadvisors.com",
+        "contactType": "sales",
+        "areaServed": "US",
+        "availableLanguage": "English"
+      },
+      "hasOfferCatalog": {
+        "@id": "https://prodentadvisors.com/services.html#catalog"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://prodentadvisors.com/about.html#kathim-mualla",
+      "name": "Kathim Mualla",
+      "jobTitle": "Founder",
+      "worksFor": {
+        "@id": "https://prodentadvisors.com/#organization"
+      },
+      "url": "https://prodentadvisors.com/about.html",
+      "image": "https://prodentadvisors.com/assets/img/kathim.jpg"
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://prodentadvisors.com/#website",
+      "url": "https://prodentadvisors.com/",
+      "name": "ProDent Advisors",
+      "publisher": {
+        "@id": "https://prodentadvisors.com/#organization"
+      },
+      "inLanguage": "en-US"
+    },
+    {
+      "@type": "Service",
+      "@id": "https://prodentadvisors.com/services.html#service",
+      "name": "Dental Consulting Services",
+      "serviceType": "Dental practice services",
+      "description": "Dental practice startups, consulting, marketing, insurance billing and credentialing, with scopes and starting prices listed on the page.",
+      "url": "https://prodentadvisors.com/services.html",
+      "provider": {
+        "@id": "https://prodentadvisors.com/#organization"
+      },
+      "areaServed": {
+        "@type": "Country",
+        "name": "United States"
+      },
+      "offers": [
+        {
+          "@type": "Offer",
+          "name": "Turnkey Practice Startup",
+          "price": "35000",
+          "priceCurrency": "USD"
+        },
+        {
+          "@type": "Offer",
+          "name": "DIY Startup Guidance",
+          "price": "15000",
+          "priceCurrency": "USD"
+        },
+        {
+          "@type": "Offer",
+          "name": "Hourly Consulting",
+          "price": "1000",
+          "priceCurrency": "USD"
+        },
+        {
+          "@type": "Offer",
+          "name": "Ongoing Retainer",
+          "price": "6000",
+          "priceCurrency": "USD"
+        },
+        {
+          "@type": "Offer",
+          "name": "SEO",
+          "price": "899",
+          "priceCurrency": "USD"
+        },
+        {
+          "@type": "Offer",
+          "name": "Practice Website",
+          "price": "2499",
+          "priceCurrency": "USD"
+        },
+        {
+          "@type": "Offer",
+          "name": "Meta Ads",
+          "price": "3000",
+          "priceCurrency": "USD"
+        },
+        {
+          "@type": "Offer",
+          "name": "Google Ads Management",
+          "price": "1499",
+          "priceCurrency": "USD"
+        },
+        {
+          "@type": "Offer",
+          "name": "Branding",
+          "price": "699",
+          "priceCurrency": "USD"
+        },
+        {
+          "@type": "Offer",
+          "name": "Insurance Credentialing (per company)",
+          "price": "150",
+          "priceCurrency": "USD"
+        },
+        {
+          "@type": "Offer",
+          "name": "Insurance Billing",
+          "price": "1249",
+          "priceCurrency": "USD"
+        },
+        {
+          "@type": "Offer",
+          "name": "Patient Billing",
+          "price": "850",
+          "priceCurrency": "USD"
+        },
+        {
+          "@type": "Offer",
+          "name": "Eligibility & Benefits Verification",
+          "price": "750",
+          "priceCurrency": "USD"
+        }
+      ]
+    },
+    {
+      "@type": "OfferCatalog",
+      "@id": "https://prodentadvisors.com/services.html#catalog",
+      "name": "ProDent Advisors Services",
+      "itemListElement": [
+        {
+          "@type": "Offer",
+          "name": "Turnkey Practice Startup",
+          "price": "35000",
+          "priceCurrency": "USD"
+        },
+        {
+          "@type": "Offer",
+          "name": "DIY Startup Guidance",
+          "price": "15000",
+          "priceCurrency": "USD"
+        },
+        {
+          "@type": "Offer",
+          "name": "Hourly Consulting",
+          "price": "1000",
+          "priceCurrency": "USD"
+        },
+        {
+          "@type": "Offer",
+          "name": "Ongoing Retainer",
+          "price": "6000",
+          "priceCurrency": "USD"
+        },
+        {
+          "@type": "Offer",
+          "name": "SEO",
+          "price": "899",
+          "priceCurrency": "USD"
+        },
+        {
+          "@type": "Offer",
+          "name": "Practice Website",
+          "price": "2499",
+          "priceCurrency": "USD"
+        },
+        {
+          "@type": "Offer",
+          "name": "Meta Ads",
+          "price": "3000",
+          "priceCurrency": "USD"
+        },
+        {
+          "@type": "Offer",
+          "name": "Google Ads Management",
+          "price": "1499",
+          "priceCurrency": "USD"
+        },
+        {
+          "@type": "Offer",
+          "name": "Branding",
+          "price": "699",
+          "priceCurrency": "USD"
+        },
+        {
+          "@type": "Offer",
+          "name": "Insurance Credentialing (per company)",
+          "price": "150",
+          "priceCurrency": "USD"
+        },
+        {
+          "@type": "Offer",
+          "name": "Insurance Billing",
+          "price": "1249",
+          "priceCurrency": "USD"
+        },
+        {
+          "@type": "Offer",
+          "name": "Patient Billing",
+          "price": "850",
+          "priceCurrency": "USD"
+        },
+        {
+          "@type": "Offer",
+          "name": "Eligibility & Benefits Verification",
+          "price": "750",
+          "priceCurrency": "USD"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Do you work with practices nationwide?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes — all 50 states. Most consulting, marketing, and billing work happens over video and screen-share, and we'll come on-site when it makes sense, especially for turnkey startups."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What does the $5,000 deposit cover?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It gets planning started and counts toward your total, so it's not an extra fee on top. For the turnkey build it's non-refundable, because we start committing to vendors and putting in hours right away."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I combine services — say, billing plus marketing?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Most clients do. Since marketing, billing, credentialing, and consulting all live under one roof, we can put them together into one plan that makes sense. Tell us what you need on the free call and we'll suggest the mix."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is the flat-rate or percentage billing better for me?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Honest answer: it depends on how much you collect. Higher-volume practices usually do better on the flat $1,249/month, while smaller or seasonal practices often come out ahead at 2.4% of collections. Bring us a few months of numbers and we'll run both and tell you which one is cheaper for you."
+          }
+        }
+      ]
+    }
+  ]
+}
   </script>
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
   <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-XXXXXXXXXX');</script>
@@ -45,7 +334,7 @@
   <header class="site-header" id="site-header">
     <div class="container nav-inner">
       <a class="brand" href="index.html" aria-label="ProDent Advisors — home">
-        <img class="brand-logo" src="assets/img/logo-full.png" width="620" height="247" alt="ProDent Advisors" />
+        <picture><source type="image/webp" srcset="assets/img/logo-full.webp" /><img class="brand-logo" src="assets/img/logo-full.png" width="620" height="247" alt="ProDent Advisors" fetchpriority="high" /></picture>
       </a>
       <nav class="nav" aria-label="Primary">
         <button class="nav-toggle" aria-expanded="false" aria-controls="nav-menu" aria-label="Open menu">
@@ -116,7 +405,8 @@
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 6 6 6-6 6"/></svg>
           <span>Services</span>
         </nav>
-        <h1>Good work starts with a <span class="accent">clear scope.</span></h1>
+        <h1>Dental Practice Services &amp; Pricing: Startups, Consulting, Marketing, Billing</h1>
+        <p class="lead">Good work starts with a <span class="accent">clear scope.</span></p>
         <p>Every engagement is designed around a business problem, not a menu item. These are the ways we can work together—and the starting investment for each.</p>
         <div class="btn-row mt-4">
           <a class="btn btn-primary" href="contact.html">Schedule a free consultation
@@ -126,7 +416,7 @@
     </section>
 
     <!-- jump nav -->
-    <section class="trustbar">
+    <section class="trustbar" id="catalog">
       <div class="container trustbar-inner" style="gap:clamp(1rem,4vw,2.5rem)">
         <a class="text-link" href="#startups">Startups</a>
         <a class="text-link" href="#consulting">Consulting &amp; retainer</a>
@@ -355,7 +645,7 @@
     <div class="container">
       <div class="footer-grid">
         <div class="footer-about">
-          <img class="footer-logo" src="assets/img/logo-light.png" width="620" height="247" alt="ProDent Advisors" />
+          <picture><source type="image/webp" srcset="assets/img/logo-light.webp" /><img class="footer-logo" src="assets/img/logo-light.png" width="620" height="247" alt="ProDent Advisors" loading="lazy" /></picture>
           <p>We help dentists open, run, and grow their practices — from the first lease to a full schedule. Based in Northern Virginia, working with practices in all 50 states.</p>
           <div class="socials">
             <a href="https://www.instagram.com/" aria-label="Instagram" rel="noopener" target="_blank"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg></a>

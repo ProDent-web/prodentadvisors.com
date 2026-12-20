@@ -3,14 +3,14 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Dental Practice Websites | ProDent Advisors</title>
-  <meta name="description" content="A custom dental practice website for $2,499 flat — FREE with a 1-year SEO contract. Mobile-friendly, fast, built to convert, with online booking wired to your front desk and domain, email & hosting handled." />
+  <title>Dental Practice Website Design | ProDent Advisors</title>
+  <meta name="description" content="Dental websites built to book patients: fast, mobile-friendly and SEO groundwork. One flat fee, or free with a 1-year SEO contract." />
   <link rel="canonical" href="https://prodentadvisors.com/services-website.html" />
   <meta name="theme-color" content="#06232e" />
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="ProDent Advisors" />
-  <meta property="og:title" content="Dental Practice Websites | ProDent Advisors" />
-  <meta property="og:description" content="A site that books patients, not just a brochure. $2,499 flat — free with a 1-year SEO contract. Booking, forms, domain, email & hosting all handled." />
+  <meta property="og:title" content="Dental Practice Website Design | ProDent Advisors" />
+  <meta property="og:description" content="Dental websites built to book patients: fast, mobile-friendly and SEO groundwork. One flat fee, or free with a 1-year SEO contract." />
   <meta property="og:url" content="https://prodentadvisors.com/services-website.html" />
   <meta property="og:image" content="https://prodentadvisors.com/assets/img/og-image.png" />
   <meta name="twitter:card" content="summary_large_image" />
@@ -22,17 +22,149 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link rel="stylesheet" href="assets/css/styles.css" />
   <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "Service",
-    "serviceType": "Dental Practice Website Design",
-    "provider": { "@type": "Organization", "name": "ProDent Advisors" },
-    "areaServed": "United States",
-    "description": "Custom dental practice websites — mobile-friendly, fast, and built to convert visitors into appointments, with online booking, contact forms, domain, professional email, and hosting handled.",
-    "offers": [
-      { "@type": "Offer", "name": "Practice Website", "price": "2499", "priceCurrency": "USD" }
-    ]
-  }
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": [
+        "ProfessionalService",
+        "Organization"
+      ],
+      "@id": "https://prodentadvisors.com/#organization",
+      "name": "ProDent Advisors",
+      "legalName": "ProDent Advisors, LLC",
+      "url": "https://prodentadvisors.com/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://prodentadvisors.com/assets/img/logo-full.png"
+      },
+      "image": "https://prodentadvisors.com/assets/img/og-image.png",
+      "description": "Dental practice consulting firm helping dentists across the United States open new practices (turnkey and DIY-guided startups), run them (hourly and retainer consulting, A/R audits, compliance), grow them (Google Ads, SEO, Meta ads, websites, branding) and get paid (dental insurance billing, eligibility verification, insurance and Medicaid credentialing).",
+      "foundingDate": "2024-02",
+      "founder": {
+        "@id": "https://prodentadvisors.com/about.html#kathim-mualla"
+      },
+      "telephone": "+1-571-464-2655",
+      "email": "info@prodentadvisors.com",
+      "priceRange": "$$$",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Sterling",
+        "addressRegion": "VA",
+        "addressCountry": "US"
+      },
+      "areaServed": {
+        "@type": "Country",
+        "name": "United States"
+      },
+      "knowsAbout": [
+        "Dental practice consulting",
+        "New dental practice startups",
+        "Dental practice management",
+        "Dental marketing",
+        "Google Ads for dentists",
+        "Dental SEO",
+        "Dental insurance billing",
+        "Dental revenue cycle management",
+        "Dental insurance credentialing",
+        "Medicaid dental credentialing",
+        "Dentrix",
+        "Denticon",
+        "CallRail"
+      ],
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "telephone": "+1-571-464-2655",
+        "email": "info@prodentadvisors.com",
+        "contactType": "sales",
+        "areaServed": "US",
+        "availableLanguage": "English"
+      },
+      "hasOfferCatalog": {
+        "@id": "https://prodentadvisors.com/services.html#catalog"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://prodentadvisors.com/about.html#kathim-mualla",
+      "name": "Kathim Mualla",
+      "jobTitle": "Founder",
+      "worksFor": {
+        "@id": "https://prodentadvisors.com/#organization"
+      },
+      "url": "https://prodentadvisors.com/about.html",
+      "image": "https://prodentadvisors.com/assets/img/kathim.jpg"
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://prodentadvisors.com/#website",
+      "url": "https://prodentadvisors.com/",
+      "name": "ProDent Advisors",
+      "publisher": {
+        "@id": "https://prodentadvisors.com/#organization"
+      },
+      "inLanguage": "en-US"
+    },
+    {
+      "@type": "Service",
+      "@id": "https://prodentadvisors.com/services-website.html#service",
+      "name": "Dental Practice Website Design",
+      "serviceType": "Dental practice website design",
+      "description": "Custom dental practice websites that are mobile-friendly, fast, and built to convert, with online booking, contact forms, domain, professional email, and hosting. $2,499 flat, or free with a 1-year SEO contract.",
+      "url": "https://prodentadvisors.com/services-website.html",
+      "provider": {
+        "@id": "https://prodentadvisors.com/#organization"
+      },
+      "areaServed": {
+        "@type": "Country",
+        "name": "United States"
+      },
+      "offers": {
+        "@type": "Offer",
+        "name": "Practice Website",
+        "price": "2499",
+        "priceCurrency": "USD"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "How does the free website with SEO work?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sign a 1-year SEO contract at $899/mo and the website costs you nothing — we waive the full $2,499. The site gets designed and built exactly the same way; the SEO contract just covers it."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do I need to set up hosting, a domain, or email myself?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Your domain, professional email, and hosting are all handled for you as part of the build — one less set of vendors and logins to manage."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can patients actually book through the site?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Online booking and contact forms are wired to your front desk, so a request turns into an appointment on your schedule instead of an email nobody saw."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is SEO included in the $2,499?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Honest answer: they're separate jobs. The build includes the SEO groundwork — content structure and speed done right from day one — but ongoing SEO (local rankings, Google Business Profile, monthly reporting) is its own service at $899/mo. That's exactly why the bundle exists: sign a year of SEO and the website is free."
+          }
+        }
+      ]
+    }
+  ]
+}
   </script>
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
   <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-XXXXXXXXXX');</script>
@@ -43,7 +175,7 @@
   <header class="site-header" id="site-header">
     <div class="container nav-inner">
       <a class="brand" href="index.html" aria-label="ProDent Advisors — home">
-        <img class="brand-logo" src="assets/img/logo-full.png" width="620" height="247" alt="ProDent Advisors" />
+        <picture><source type="image/webp" srcset="assets/img/logo-full.webp" /><img class="brand-logo" src="assets/img/logo-full.png" width="620" height="247" alt="ProDent Advisors" fetchpriority="high" /></picture>
       </a>
       <nav class="nav" aria-label="Primary">
         <button class="nav-toggle" aria-expanded="false" aria-controls="nav-menu" aria-label="Open menu">
@@ -116,7 +248,8 @@
           <span>Practice Website</span>
         </nav>
         <span class="eyebrow on-dark">Practice websites</span>
-        <h1 class="mt-2">A website that books patients, not just a brochure</h1>
+        <h1 class="mt-2">Dental Practice Websites That Book Patients, Not Just a Brochure</h1>
+        <p class="lead">A website that books patients, not just a brochure</p>
         <p>We design and build a custom site for your practice, wire online booking and contact forms straight to your front desk, and handle the domain, professional email, and hosting. $2,499 flat — or free when you bundle it with a year of <a href="services-seo.html" style="color:inherit">SEO</a>.</p>
         <div class="btn-row mt-4">
           <a class="btn btn-primary" href="contact.html">Schedule a free consultation
@@ -338,7 +471,7 @@
     <div class="container">
       <div class="footer-grid">
         <div class="footer-about">
-          <img class="footer-logo" src="assets/img/logo-light.png" width="620" height="247" alt="ProDent Advisors" />
+          <picture><source type="image/webp" srcset="assets/img/logo-light.webp" /><img class="footer-logo" src="assets/img/logo-light.png" width="620" height="247" alt="ProDent Advisors" loading="lazy" /></picture>
           <p>We help dentists open, run, and grow their practices — from the first lease to a full schedule. Based in Northern Virginia, working with practices in all 50 states.</p>
           <div class="socials">
             <a href="https://www.instagram.com/" aria-label="Instagram" rel="noopener" target="_blank"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg></a>

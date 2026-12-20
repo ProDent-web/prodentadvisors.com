@@ -3,14 +3,14 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Turnkey Practice Launch | ProDent Advisors</title>
-  <meta name="description" content="We build your entire dental practice for $35,000 flat — signed lease to first patient in 4–6 months. Build-out, legal, financial, systems, team, and launch marketing, with one point of contact. $5,000 deposit starts planning." />
+  <title>Turnkey Dental Practice Startup ($35K Flat) | ProDent Advisors</title>
+  <meta name="description" content="Turnkey dental practice startup for one flat $35,000 fee: build-out, legal, financing, systems, hiring, credentialing and launch marketing." />
   <link rel="canonical" href="https://prodentadvisors.com/services-turnkey.html" />
   <meta name="theme-color" content="#06232e" />
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="ProDent Advisors" />
-  <meta property="og:title" content="Turnkey Practice Launch | ProDent Advisors" />
-  <meta property="og:description" content="From signed lease to your first patient in the chair — one team, one point of contact, one flat fee of $35,000. Six workstreams, everything done for you, in 4–6 months." />
+  <meta property="og:title" content="Turnkey Dental Practice Startup ($35K Flat) | ProDent Advisors" />
+  <meta property="og:description" content="Turnkey dental practice startup for one flat $35,000 fee: build-out, legal, financing, systems, hiring, credentialing and launch marketing." />
   <meta property="og:url" content="https://prodentadvisors.com/services-turnkey.html" />
   <meta property="og:image" content="https://prodentadvisors.com/assets/img/og-image.png" />
   <meta name="twitter:card" content="summary_large_image" />
@@ -22,17 +22,157 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link rel="stylesheet" href="assets/css/styles.css" />
   <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "Service",
-    "serviceType": "Turnkey Dental Practice Launch",
-    "provider": { "@type": "Organization", "name": "ProDent Advisors" },
-    "areaServed": "United States",
-    "description": "Complete done-for-you dental practice launch — build-out, business and legal setup, financial systems, software, hiring, and launch marketing, from signed lease to first patient in 4–6 months.",
-    "offers": [
-      { "@type": "Offer", "name": "Turnkey Practice Launch", "price": "35000", "priceCurrency": "USD" }
-    ]
-  }
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": [
+        "ProfessionalService",
+        "Organization"
+      ],
+      "@id": "https://prodentadvisors.com/#organization",
+      "name": "ProDent Advisors",
+      "legalName": "ProDent Advisors, LLC",
+      "url": "https://prodentadvisors.com/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://prodentadvisors.com/assets/img/logo-full.png"
+      },
+      "image": "https://prodentadvisors.com/assets/img/og-image.png",
+      "description": "Dental practice consulting firm helping dentists across the United States open new practices (turnkey and DIY-guided startups), run them (hourly and retainer consulting, A/R audits, compliance), grow them (Google Ads, SEO, Meta ads, websites, branding) and get paid (dental insurance billing, eligibility verification, insurance and Medicaid credentialing).",
+      "foundingDate": "2024-02",
+      "founder": {
+        "@id": "https://prodentadvisors.com/about.html#kathim-mualla"
+      },
+      "telephone": "+1-571-464-2655",
+      "email": "info@prodentadvisors.com",
+      "priceRange": "$$$",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Sterling",
+        "addressRegion": "VA",
+        "addressCountry": "US"
+      },
+      "areaServed": {
+        "@type": "Country",
+        "name": "United States"
+      },
+      "knowsAbout": [
+        "Dental practice consulting",
+        "New dental practice startups",
+        "Dental practice management",
+        "Dental marketing",
+        "Google Ads for dentists",
+        "Dental SEO",
+        "Dental insurance billing",
+        "Dental revenue cycle management",
+        "Dental insurance credentialing",
+        "Medicaid dental credentialing",
+        "Dentrix",
+        "Denticon",
+        "CallRail"
+      ],
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "telephone": "+1-571-464-2655",
+        "email": "info@prodentadvisors.com",
+        "contactType": "sales",
+        "areaServed": "US",
+        "availableLanguage": "English"
+      },
+      "hasOfferCatalog": {
+        "@id": "https://prodentadvisors.com/services.html#catalog"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://prodentadvisors.com/about.html#kathim-mualla",
+      "name": "Kathim Mualla",
+      "jobTitle": "Founder",
+      "worksFor": {
+        "@id": "https://prodentadvisors.com/#organization"
+      },
+      "url": "https://prodentadvisors.com/about.html",
+      "image": "https://prodentadvisors.com/assets/img/kathim.jpg"
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://prodentadvisors.com/#website",
+      "url": "https://prodentadvisors.com/",
+      "name": "ProDent Advisors",
+      "publisher": {
+        "@id": "https://prodentadvisors.com/#organization"
+      },
+      "inLanguage": "en-US"
+    },
+    {
+      "@type": "Service",
+      "@id": "https://prodentadvisors.com/services-turnkey.html#service",
+      "name": "Turnkey Dental Practice Startup",
+      "serviceType": "Turnkey dental practice launch",
+      "description": "Done-for-you dental practice launch for one flat $35,000 fee: build-out, business and legal, financial, systems, team, and marketing and launch, from signed lease to first patient.",
+      "url": "https://prodentadvisors.com/services-turnkey.html",
+      "provider": {
+        "@id": "https://prodentadvisors.com/#organization"
+      },
+      "areaServed": {
+        "@type": "Country",
+        "name": "United States"
+      },
+      "offers": {
+        "@type": "Offer",
+        "name": "Turnkey Practice Launch",
+        "price": "35000",
+        "priceCurrency": "USD"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What does the $5,000 deposit cover?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It gets planning started and counts toward your total, so it's not an extra fee on top. For the turnkey build it's non-refundable, because we start committing to vendors and putting in hours right away."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How long does the launch take?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Most turnkey builds run 4–6 months from deposit to opening day, depending on lease, permitting, and construction in your market. We'll give you an honest timeline before you commit, then stay on the vendors to hold it."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What exactly is inside the $35,000?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Everything in the six workstreams above, under one flat fee — including your brand identity, practice website, insurance credentialing, hiring, your first two months of Google Ads management, your first two months of insurance billing, the grand opening event, and 90 days of post-launch advisory. The fee covers our work end to end; your build-out, equipment, and rent are the practice's own investments — and those are exactly where our negotiation saves you the most."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How involved do I need to be?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "You make the decisions; we do everything else. You approve the space, the design, the equipment, and the hires — we coordinate the contractors, attorneys, equipment reps, software vendors, and insurance companies, and you have one point of contact for all of it."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What happens after opening day?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "We stay for 90 days of post-launch advisory, and your first two months of Google Ads management and insurance billing are already included. After that, most practices keep whichever pieces they want — marketing, billing, or an ongoing retainer — month-to-month, with 30 days' notice and no long-term lock-in."
+          }
+        }
+      ]
+    }
+  ]
+}
   </script>
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
   <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-XXXXXXXXXX');</script>
@@ -43,7 +183,7 @@
   <header class="site-header" id="site-header">
     <div class="container nav-inner">
       <a class="brand" href="index.html" aria-label="ProDent Advisors — home">
-        <img class="brand-logo" src="assets/img/logo-full.png" width="620" height="247" alt="ProDent Advisors" />
+        <picture><source type="image/webp" srcset="assets/img/logo-full.webp" /><img class="brand-logo" src="assets/img/logo-full.png" width="620" height="247" alt="ProDent Advisors" fetchpriority="high" /></picture>
       </a>
       <nav class="nav" aria-label="Primary">
         <button class="nav-toggle" aria-expanded="false" aria-controls="nav-menu" aria-label="Open menu">
@@ -117,7 +257,8 @@
           <span>Turnkey Practice Launch</span>
         </nav>
         <span class="eyebrow on-dark">Flagship program · Practice startups</span>
-        <h1 class="mt-2">From signed lease to your first patient in the chair</h1>
+        <h1 class="mt-2">Turnkey Dental Practice Startup: From Signed Lease to Your First Patient</h1>
+        <p class="lead">From signed lease to your first patient in the chair</p>
         <p>The Turnkey Practice Launch is everything needed to open your practice — one team, one point of contact, one flat fee. You make the decisions; we do everything else. Instead of juggling contractors, attorneys, equipment reps, software vendors, and insurance companies yourself, you talk to us — and we coordinate all of them.</p>
         <div class="btn-row mt-4">
           <a class="btn btn-primary" href="contact.html">Schedule a free consultation
@@ -407,7 +548,7 @@
     <div class="container">
       <div class="footer-grid">
         <div class="footer-about">
-          <img class="footer-logo" src="assets/img/logo-light.png" width="620" height="247" alt="ProDent Advisors" />
+          <picture><source type="image/webp" srcset="assets/img/logo-light.webp" /><img class="footer-logo" src="assets/img/logo-light.png" width="620" height="247" alt="ProDent Advisors" loading="lazy" /></picture>
           <p>We help dentists open, run, and grow their practices — from the first lease to a full schedule. Based in Northern Virginia, working with practices in all 50 states.</p>
           <div class="socials">
             <a href="https://www.instagram.com/" aria-label="Instagram" rel="noopener" target="_blank"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg></a>
