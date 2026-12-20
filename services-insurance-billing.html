@@ -3,14 +3,14 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Dental Insurance Billing & RCM | ProDent Advisors</title>
-  <meta name="description" content="Dental insurance billing and full revenue cycle management — $1,249/mo flat or 2.4% of insurance collections. Claims out in 24–48 hours, payments posted within 72 hours of EOB receipt, denials appealed with narratives, and a shared log so you see every claim." />
+  <title>Dental Insurance Billing Services &amp; RCM | ProDent Advisors</title>
+  <meta name="description" content="Dental insurance billing: claims out in 24–48 hours, payments posted, denial follow-up and aged A/R recovery." />
   <link rel="canonical" href="https://prodentadvisors.com/services-insurance-billing.html" />
   <meta name="theme-color" content="#06232e" />
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="ProDent Advisors" />
-  <meta property="og:title" content="Dental Insurance Billing & RCM | ProDent Advisors" />
-  <meta property="og:description" content="Your claims, worked like we own them — $1,249/mo flat or 2.4% of insurance collections, with service-level commitments in writing." />
+  <meta property="og:title" content="Dental Insurance Billing Services &amp; RCM | ProDent Advisors" />
+  <meta property="og:description" content="Dental insurance billing: claims out in 24–48 hours, payments posted, denial follow-up and aged A/R recovery." />
   <meta property="og:url" content="https://prodentadvisors.com/services-insurance-billing.html" />
   <meta property="og:image" content="https://prodentadvisors.com/assets/img/og-image.png" />
   <meta name="twitter:card" content="summary_large_image" />
@@ -22,17 +22,157 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link rel="stylesheet" href="assets/css/styles.css" />
   <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "Service",
-    "serviceType": "Dental Insurance Billing & Revenue Cycle Management",
-    "provider": { "@type": "Organization", "name": "ProDent Advisors" },
-    "areaServed": "United States",
-    "description": "Full dental insurance billing and revenue cycle management: claims out in 24–48 hours of completed documentation, payments posted within 72 hours of EOB receipt, denials and appeals worked within 72 hours with narratives, pre-authorizations, and aged A/R recovery — with a shared log for full claim visibility.",
-    "offers": [
-      { "@type": "Offer", "name": "Insurance Billing & RCM — flat monthly", "price": "1249", "priceCurrency": "USD" }
-    ]
-  }
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": [
+        "ProfessionalService",
+        "Organization"
+      ],
+      "@id": "https://prodentadvisors.com/#organization",
+      "name": "ProDent Advisors",
+      "legalName": "ProDent Advisors, LLC",
+      "url": "https://prodentadvisors.com/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://prodentadvisors.com/assets/img/logo-full.png"
+      },
+      "image": "https://prodentadvisors.com/assets/img/og-image.png",
+      "description": "Dental practice consulting firm helping dentists across the United States open new practices (turnkey and DIY-guided startups), run them (hourly and retainer consulting, A/R audits, compliance), grow them (Google Ads, SEO, Meta ads, websites, branding) and get paid (dental insurance billing, eligibility verification, insurance and Medicaid credentialing).",
+      "foundingDate": "2024-02",
+      "founder": {
+        "@id": "https://prodentadvisors.com/about.html#kathim-mualla"
+      },
+      "telephone": "+1-571-464-2655",
+      "email": "info@prodentadvisors.com",
+      "priceRange": "$$$",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Sterling",
+        "addressRegion": "VA",
+        "addressCountry": "US"
+      },
+      "areaServed": {
+        "@type": "Country",
+        "name": "United States"
+      },
+      "knowsAbout": [
+        "Dental practice consulting",
+        "New dental practice startups",
+        "Dental practice management",
+        "Dental marketing",
+        "Google Ads for dentists",
+        "Dental SEO",
+        "Dental insurance billing",
+        "Dental revenue cycle management",
+        "Dental insurance credentialing",
+        "Medicaid dental credentialing",
+        "Dentrix",
+        "Denticon",
+        "CallRail"
+      ],
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "telephone": "+1-571-464-2655",
+        "email": "info@prodentadvisors.com",
+        "contactType": "sales",
+        "areaServed": "US",
+        "availableLanguage": "English"
+      },
+      "hasOfferCatalog": {
+        "@id": "https://prodentadvisors.com/services.html#catalog"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://prodentadvisors.com/about.html#kathim-mualla",
+      "name": "Kathim Mualla",
+      "jobTitle": "Founder",
+      "worksFor": {
+        "@id": "https://prodentadvisors.com/#organization"
+      },
+      "url": "https://prodentadvisors.com/about.html",
+      "image": "https://prodentadvisors.com/assets/img/kathim.jpg"
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://prodentadvisors.com/#website",
+      "url": "https://prodentadvisors.com/",
+      "name": "ProDent Advisors",
+      "publisher": {
+        "@id": "https://prodentadvisors.com/#organization"
+      },
+      "inLanguage": "en-US"
+    },
+    {
+      "@type": "Service",
+      "@id": "https://prodentadvisors.com/services-insurance-billing.html#service",
+      "name": "Dental Insurance Billing and RCM",
+      "serviceType": "Dental insurance billing and revenue cycle management",
+      "description": "Dental insurance billing and revenue cycle management: claims out in 24–48 hours, payments posted within 72 hours of EOB receipt, denials appealed with narratives, and aged A/R follow-up. $1,249/mo flat or 2.4% of insurance collections.",
+      "url": "https://prodentadvisors.com/services-insurance-billing.html",
+      "provider": {
+        "@id": "https://prodentadvisors.com/#organization"
+      },
+      "areaServed": {
+        "@type": "Country",
+        "name": "United States"
+      },
+      "offers": {
+        "@type": "Offer",
+        "name": "Insurance Billing — flat monthly",
+        "price": "1249",
+        "priceCurrency": "USD"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Is the flat-rate or percentage billing better for me?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Honest answer: it depends on how much you collect. Higher-volume practices usually do better on the flat $1,249/month, while smaller or seasonal practices often come out ahead at 2.4% of collections. Bring us a few months of numbers and we'll run both and tell you which one is cheaper for you."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How fast do claims actually go out?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Within 24–48 hours of completed documentation. The \"completed\" part matters — a claim can't go out clean without the notes and attachments payers require, so we tell you exactly what's missing instead of letting the claim sit. You can see where every claim stands in the shared log."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What happens when a claim gets denied?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "We work it within 72 hours — an appeal with a supporting narrative, not just a resubmission, because that's what actually gets denials overturned. Claims that age out anyway go into A/R follow-up and stay there until they're recovered or genuinely resolved."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can you take over billing for an existing practice?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. We regularly take over billing mid-stream, clean up aging claims, and get collections back on track — often the engagement pays for itself quickly."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Am I locked into a contract?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Insurance billing is month-to-month with 30 days' notice, on either pricing structure. Before we touch any patient data we sign a Business Associate Agreement, and the service-level commitments on this page are written into your agreement."
+          }
+        }
+      ]
+    }
+  ]
+}
   </script>
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
   <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-XXXXXXXXXX');</script>
@@ -43,7 +183,7 @@
   <header class="site-header" id="site-header">
     <div class="container nav-inner">
       <a class="brand" href="index.html" aria-label="ProDent Advisors — home">
-        <img class="brand-logo" src="assets/img/logo-full.png" width="620" height="247" alt="ProDent Advisors" />
+        <picture><source type="image/webp" srcset="assets/img/logo-full.webp" /><img class="brand-logo" src="assets/img/logo-full.png" width="620" height="247" alt="ProDent Advisors" fetchpriority="high" /></picture>
       </a>
       <nav class="nav" aria-label="Primary">
         <button class="nav-toggle" aria-expanded="false" aria-controls="nav-menu" aria-label="Open menu">
@@ -116,7 +256,8 @@
           <span>Insurance Billing &amp; RCM</span>
         </nav>
         <span class="eyebrow on-dark">Insurance billing &amp; RCM</span>
-        <h1 class="mt-2">Your claims, worked like we own them</h1>
+        <h1 class="mt-2">Dental Insurance Billing &amp; RCM: Your Claims, Worked Like We Own Them</h1>
+        <p class="lead">Your claims, worked like we own them</p>
         <p>Full revenue cycle management for your practice: claims out within 24–48 hours, payments posted within 72 hours of the EOB, denials appealed with real narratives, and aged A/R chased until it's recovered — all visible to you in a shared log, all month-to-month.</p>
         <div class="btn-row mt-4">
           <a class="btn btn-primary" href="contact.html">Schedule a free consultation
@@ -298,7 +439,7 @@
     <div class="container">
       <div class="footer-grid">
         <div class="footer-about">
-          <img class="footer-logo" src="assets/img/logo-light.png" width="620" height="247" alt="ProDent Advisors" />
+          <picture><source type="image/webp" srcset="assets/img/logo-light.webp" /><img class="footer-logo" src="assets/img/logo-light.png" width="620" height="247" alt="ProDent Advisors" loading="lazy" /></picture>
           <p>We help dentists open, run, and grow their practices — from the first lease to a full schedule. Based in Northern Virginia, working with practices in all 50 states.</p>
           <div class="socials">
             <a href="https://www.instagram.com/" aria-label="Instagram" rel="noopener" target="_blank"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg></a>

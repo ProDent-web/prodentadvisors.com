@@ -3,14 +3,14 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Ongoing Retainer | ProDent Advisors</title>
-  <meta name="description" content="An ongoing retainer for dental practices at $6,000/month — monthly report and KPI reviews, staff-meeting participation, and ongoing strategic guidance. Month-to-month, with hourly consulting as the lighter option." />
+  <title>Dental Consulting Retainer ($6K/mo) | ProDent Advisors</title>
+  <meta name="description" content="Monthly dental consulting retainer: KPI reviews, staff-meeting participation and ongoing strategy for growing practices. $6,000/month." />
   <link rel="canonical" href="https://prodentadvisors.com/services-retainer.html" />
   <meta name="theme-color" content="#06232e" />
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="ProDent Advisors" />
-  <meta property="og:title" content="Ongoing Retainer | ProDent Advisors" />
-  <meta property="og:description" content="A partner in your practice month after month — we review the numbers, join your staff meetings, and help set direction. $6,000/month, month-to-month." />
+  <meta property="og:title" content="Dental Consulting Retainer ($6K/mo) | ProDent Advisors" />
+  <meta property="og:description" content="Monthly dental consulting retainer: KPI reviews, staff-meeting participation and ongoing strategy for growing practices. $6,000/month." />
   <meta property="og:url" content="https://prodentadvisors.com/services-retainer.html" />
   <meta property="og:image" content="https://prodentadvisors.com/assets/img/og-image.png" />
   <meta name="twitter:card" content="summary_large_image" />
@@ -22,17 +22,157 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link rel="stylesheet" href="assets/css/styles.css" />
   <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "Service",
-    "serviceType": "Dental Practice Retainer Consulting",
-    "provider": { "@type": "Organization", "name": "ProDent Advisors" },
-    "areaServed": "United States",
-    "description": "Ongoing monthly retainer for dental practice owners — monthly report and KPI reviews, staff-meeting participation, and ongoing strategic guidance.",
-    "offers": [
-      { "@type": "Offer", "name": "Ongoing Retainer", "price": "6000", "priceCurrency": "USD" }
-    ]
-  }
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": [
+        "ProfessionalService",
+        "Organization"
+      ],
+      "@id": "https://prodentadvisors.com/#organization",
+      "name": "ProDent Advisors",
+      "legalName": "ProDent Advisors, LLC",
+      "url": "https://prodentadvisors.com/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://prodentadvisors.com/assets/img/logo-full.png"
+      },
+      "image": "https://prodentadvisors.com/assets/img/og-image.png",
+      "description": "Dental practice consulting firm helping dentists across the United States open new practices (turnkey and DIY-guided startups), run them (hourly and retainer consulting, A/R audits, compliance), grow them (Google Ads, SEO, Meta ads, websites, branding) and get paid (dental insurance billing, eligibility verification, insurance and Medicaid credentialing).",
+      "foundingDate": "2024-02",
+      "founder": {
+        "@id": "https://prodentadvisors.com/about.html#kathim-mualla"
+      },
+      "telephone": "+1-571-464-2655",
+      "email": "info@prodentadvisors.com",
+      "priceRange": "$$$",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Sterling",
+        "addressRegion": "VA",
+        "addressCountry": "US"
+      },
+      "areaServed": {
+        "@type": "Country",
+        "name": "United States"
+      },
+      "knowsAbout": [
+        "Dental practice consulting",
+        "New dental practice startups",
+        "Dental practice management",
+        "Dental marketing",
+        "Google Ads for dentists",
+        "Dental SEO",
+        "Dental insurance billing",
+        "Dental revenue cycle management",
+        "Dental insurance credentialing",
+        "Medicaid dental credentialing",
+        "Dentrix",
+        "Denticon",
+        "CallRail"
+      ],
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "telephone": "+1-571-464-2655",
+        "email": "info@prodentadvisors.com",
+        "contactType": "sales",
+        "areaServed": "US",
+        "availableLanguage": "English"
+      },
+      "hasOfferCatalog": {
+        "@id": "https://prodentadvisors.com/services.html#catalog"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://prodentadvisors.com/about.html#kathim-mualla",
+      "name": "Kathim Mualla",
+      "jobTitle": "Founder",
+      "worksFor": {
+        "@id": "https://prodentadvisors.com/#organization"
+      },
+      "url": "https://prodentadvisors.com/about.html",
+      "image": "https://prodentadvisors.com/assets/img/kathim.jpg"
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://prodentadvisors.com/#website",
+      "url": "https://prodentadvisors.com/",
+      "name": "ProDent Advisors",
+      "publisher": {
+        "@id": "https://prodentadvisors.com/#organization"
+      },
+      "inLanguage": "en-US"
+    },
+    {
+      "@type": "Service",
+      "@id": "https://prodentadvisors.com/services-retainer.html#service",
+      "name": "Dental Consulting Retainer",
+      "serviceType": "Dental consulting retainer",
+      "description": "Monthly dental consulting retainer at $6,000/month: report and KPI reviews, staff-meeting participation, and ongoing strategic guidance. Month-to-month.",
+      "url": "https://prodentadvisors.com/services-retainer.html",
+      "provider": {
+        "@id": "https://prodentadvisors.com/#organization"
+      },
+      "areaServed": {
+        "@type": "Country",
+        "name": "United States"
+      },
+      "offers": {
+        "@type": "Offer",
+        "name": "Ongoing Retainer",
+        "price": "6000",
+        "priceCurrency": "USD"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What does the retainer actually include each month?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Four things, every month: we review your reports and KPIs with you, we sit in on your staff meetings, we help you set and hold strategic direction, and we stay continuously involved in between — not a report that shows up once and gets filed."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Hourly or retainer — which is right for me?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Start with hourly consulting if there's one problem on your mind — a stalled marketing channel, a pricing question, a tricky hire. The retainer makes sense when you want us there every month: reviewing reports, sitting in on staff meetings, keeping the plan on track. Not sure? Ask on the free call and we'll tell you straight."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do you work remotely?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Most of this work happens over video and screen-share, which is how we serve practices in all 50 states. When an on-site visit would help, we make the trip."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is there a long-term contract?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. The retainer runs month-to-month with 30 days' notice — no long-term lock-in. And what we've committed to is written into the agreement, every time."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Who is the retainer for?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Growing practices that are already open and seeing patients, and want continuous expert support rather than one-off advice. If you haven't opened yet, that work lives under our practice startup services instead."
+          }
+        }
+      ]
+    }
+  ]
+}
   </script>
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
   <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-XXXXXXXXXX');</script>
@@ -43,7 +183,7 @@
   <header class="site-header" id="site-header">
     <div class="container nav-inner">
       <a class="brand" href="index.html" aria-label="ProDent Advisors — home">
-        <img class="brand-logo" src="assets/img/logo-full.png" width="620" height="247" alt="ProDent Advisors" />
+        <picture><source type="image/webp" srcset="assets/img/logo-full.webp" /><img class="brand-logo" src="assets/img/logo-full.png" width="620" height="247" alt="ProDent Advisors" fetchpriority="high" /></picture>
       </a>
       <nav class="nav" aria-label="Primary">
         <button class="nav-toggle" aria-expanded="false" aria-controls="nav-menu" aria-label="Open menu">
@@ -116,7 +256,8 @@
           <span>Ongoing Retainer</span>
         </nav>
         <span class="eyebrow on-dark">Ongoing retainer</span>
-        <h1 class="mt-2">A partner in your practice, month after month</h1>
+        <h1 class="mt-2">Dental Consulting Retainer: A Partner in Your Practice, Month After Month</h1>
+        <p class="lead">A partner in your practice, month after month</p>
         <p>Already open and seeing patients? Bring us into your leadership rhythm. Every month we review the numbers, sit in on staff meetings, and help you set direction — continuous, hands-on involvement, not a one-off report.</p>
         <div class="btn-row mt-4">
           <a class="btn btn-primary" href="contact.html">Schedule a free consultation
@@ -311,7 +452,7 @@
     <div class="container">
       <div class="footer-grid">
         <div class="footer-about">
-          <img class="footer-logo" src="assets/img/logo-light.png" width="620" height="247" alt="ProDent Advisors" />
+          <picture><source type="image/webp" srcset="assets/img/logo-light.webp" /><img class="footer-logo" src="assets/img/logo-light.png" width="620" height="247" alt="ProDent Advisors" loading="lazy" /></picture>
           <p>We help dentists open, run, and grow their practices — from the first lease to a full schedule. Based in Northern Virginia, working with practices in all 50 states.</p>
           <div class="socials">
             <a href="https://www.instagram.com/" aria-label="Instagram" rel="noopener" target="_blank"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg></a>

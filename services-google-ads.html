@@ -3,14 +3,14 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Google Ads &amp; Patient Acquisition | ProDent Advisors</title>
-  <meta name="description" content="Google Ads management for dental practices: $1,499/mo flat, ad budget set by you and paid direct to Google with zero markup. Campaigns, a custom landing page, conversion tracking, and front-desk call coaching — live in roughly two weeks." />
+  <title>Google Ads for Dentists | ProDent Advisors</title>
+  <meta name="description" content="Google Ads management for dentists, judged on cost per new patient, not clicks. Landing page and conversion tracking included. One flat fee." />
   <link rel="canonical" href="https://prodentadvisors.com/services-google-ads.html" />
   <meta name="theme-color" content="#06232e" />
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="ProDent Advisors" />
-  <meta property="og:title" content="Google Ads &amp; Patient Acquisition | ProDent Advisors" />
-  <meta property="og:description" content="Campaigns plus a landing page built to fill chairs. $1,499/mo management — your ad budget is set by you and paid straight to Google, zero markup." />
+  <meta property="og:title" content="Google Ads for Dentists | ProDent Advisors" />
+  <meta property="og:description" content="Google Ads management for dentists, judged on cost per new patient, not clicks. Landing page and conversion tracking included. One flat fee." />
   <meta property="og:url" content="https://prodentadvisors.com/services-google-ads.html" />
   <meta property="og:image" content="https://prodentadvisors.com/assets/img/og-image.png" />
   <meta name="twitter:card" content="summary_large_image" />
@@ -22,17 +22,157 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link rel="stylesheet" href="assets/css/styles.css" />
   <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "Service",
-    "serviceType": "Google Ads Management for Dental Practices",
-    "provider": { "@type": "Organization", "name": "ProDent Advisors" },
-    "areaServed": "United States",
-    "description": "Google Ads strategy, build, and ongoing optimization for dental practices — keywords, ad copy, Quality Score, and conversion tracking — with a custom branded landing page, zero markup on ad spend, and front-desk call coaching.",
-    "offers": [
-      { "@type": "Offer", "name": "Google Ads Management", "price": "1499", "priceCurrency": "USD" }
-    ]
-  }
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": [
+        "ProfessionalService",
+        "Organization"
+      ],
+      "@id": "https://prodentadvisors.com/#organization",
+      "name": "ProDent Advisors",
+      "legalName": "ProDent Advisors, LLC",
+      "url": "https://prodentadvisors.com/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://prodentadvisors.com/assets/img/logo-full.png"
+      },
+      "image": "https://prodentadvisors.com/assets/img/og-image.png",
+      "description": "Dental practice consulting firm helping dentists across the United States open new practices (turnkey and DIY-guided startups), run them (hourly and retainer consulting, A/R audits, compliance), grow them (Google Ads, SEO, Meta ads, websites, branding) and get paid (dental insurance billing, eligibility verification, insurance and Medicaid credentialing).",
+      "foundingDate": "2024-02",
+      "founder": {
+        "@id": "https://prodentadvisors.com/about.html#kathim-mualla"
+      },
+      "telephone": "+1-571-464-2655",
+      "email": "info@prodentadvisors.com",
+      "priceRange": "$$$",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Sterling",
+        "addressRegion": "VA",
+        "addressCountry": "US"
+      },
+      "areaServed": {
+        "@type": "Country",
+        "name": "United States"
+      },
+      "knowsAbout": [
+        "Dental practice consulting",
+        "New dental practice startups",
+        "Dental practice management",
+        "Dental marketing",
+        "Google Ads for dentists",
+        "Dental SEO",
+        "Dental insurance billing",
+        "Dental revenue cycle management",
+        "Dental insurance credentialing",
+        "Medicaid dental credentialing",
+        "Dentrix",
+        "Denticon",
+        "CallRail"
+      ],
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "telephone": "+1-571-464-2655",
+        "email": "info@prodentadvisors.com",
+        "contactType": "sales",
+        "areaServed": "US",
+        "availableLanguage": "English"
+      },
+      "hasOfferCatalog": {
+        "@id": "https://prodentadvisors.com/services.html#catalog"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://prodentadvisors.com/about.html#kathim-mualla",
+      "name": "Kathim Mualla",
+      "jobTitle": "Founder",
+      "worksFor": {
+        "@id": "https://prodentadvisors.com/#organization"
+      },
+      "url": "https://prodentadvisors.com/about.html",
+      "image": "https://prodentadvisors.com/assets/img/kathim.jpg"
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://prodentadvisors.com/#website",
+      "url": "https://prodentadvisors.com/",
+      "name": "ProDent Advisors",
+      "publisher": {
+        "@id": "https://prodentadvisors.com/#organization"
+      },
+      "inLanguage": "en-US"
+    },
+    {
+      "@type": "Service",
+      "@id": "https://prodentadvisors.com/services-google-ads.html#service",
+      "name": "Google Ads for Dentists",
+      "serviceType": "Google Ads management for dental practices",
+      "description": "Google Ads management for dental practices at $1,499/month. Campaigns, a custom landing page, conversion tracking, and front-desk call coaching. Ad budget is set by the practice and paid directly to Google.",
+      "url": "https://prodentadvisors.com/services-google-ads.html",
+      "provider": {
+        "@id": "https://prodentadvisors.com/#organization"
+      },
+      "areaServed": {
+        "@type": "Country",
+        "name": "United States"
+      },
+      "offers": {
+        "@type": "Offer",
+        "name": "Google Ads Management",
+        "price": "1499",
+        "priceCurrency": "USD"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Who pays for the ad budget?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "You do, and Google bills you directly. Our $1,499/mo covers the management — strategy, campaigns, the landing page, and coaching — with zero markup on your spend. Your ad dollars never pass through us."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How much should I budget for ads?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Honest answer: it depends — on your market, your competition, and how full you want the schedule. The budget is always set by you, never by us, and since we don't take a cut of spend we have no reason to inflate it. On the free consultation we'll recommend a starting point for your specific market."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How fast can campaigns go live?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Roughly two weeks from kickoff. That covers the strategy work, the campaign build, your custom landing page, and conversion tracking — everything tested before the first dollar of your budget is spent."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do I need a new website first?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. A custom branded landing page is part of this service, built specifically for the campaigns, so your ads don't depend on your current site. If the whole site needs replacing, that's our separate practice website service — $2,499 flat, and free with a 1-year SEO contract."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is call monitoring & coaching?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ads only pay off if the calls they generate become appointments. We listen to how your front desk handles patient calls and give feedback, so booked calls don't slip away. It's part of the service because we've run front desks ourselves — it's usually where the easiest wins are."
+          }
+        }
+      ]
+    }
+  ]
+}
   </script>
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
   <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-XXXXXXXXXX');</script>
@@ -43,7 +183,7 @@
   <header class="site-header" id="site-header">
     <div class="container nav-inner">
       <a class="brand" href="index.html" aria-label="ProDent Advisors — home">
-        <img class="brand-logo" src="assets/img/logo-full.png" width="620" height="247" alt="ProDent Advisors" />
+        <picture><source type="image/webp" srcset="assets/img/logo-full.webp" /><img class="brand-logo" src="assets/img/logo-full.png" width="620" height="247" alt="ProDent Advisors" fetchpriority="high" /></picture>
       </a>
       <nav class="nav" aria-label="Primary">
         <button class="nav-toggle" aria-expanded="false" aria-controls="nav-menu" aria-label="Open menu">
@@ -116,7 +256,8 @@
           <span>Google Ads &amp; Patient Acquisition</span>
         </nav>
         <span class="eyebrow on-dark">Marketing services</span>
-        <h1 class="mt-2">Google Ads that fill chairs, not just clicks</h1>
+        <h1 class="mt-2">Google Ads for Dentists That Fill Chairs, Not Just Clicks</h1>
+        <p class="lead">Google Ads that fill chairs, not just clicks</p>
         <p>Campaigns plus a landing page built to convert, live in roughly two weeks — run by people who learned Google Ads at the front desk of their own practice. You pay us $1,499 a month to manage it; your ad budget is set by you and paid straight to Google, with zero markup from us.</p>
         <div class="btn-row mt-4">
           <a class="btn btn-primary" href="contact.html">Schedule a free consultation
@@ -328,7 +469,7 @@
     <div class="container">
       <div class="footer-grid">
         <div class="footer-about">
-          <img class="footer-logo" src="assets/img/logo-light.png" width="620" height="247" alt="ProDent Advisors" />
+          <picture><source type="image/webp" srcset="assets/img/logo-light.webp" /><img class="footer-logo" src="assets/img/logo-light.png" width="620" height="247" alt="ProDent Advisors" loading="lazy" /></picture>
           <p>We help dentists open, run, and grow their practices — from the first lease to a full schedule. Based in Northern Virginia, working with practices in all 50 states.</p>
           <div class="socials">
             <a href="https://www.instagram.com/" aria-label="Instagram" rel="noopener" target="_blank"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg></a>
